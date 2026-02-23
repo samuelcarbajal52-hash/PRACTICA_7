@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="800">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#1a0800"/>
+      <stop offset="40%"  stop-color="#3d1200"/>
+      <stop offset="100%" stop-color="#0d0603"/>
+    </linearGradient>
+    <pattern id="grill" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="none"/>
+      <line x1="0" y1="0" x2="40" y2="40" stroke="#2a0e00" stroke-width="3" opacity="0.6"/>
+      <line x1="40" y1="0" x2="0" y2="40" stroke="#2a0e00" stroke-width="1" opacity="0.3"/>
+    </pattern>
+  </defs>
+  <rect width="1400" height="800" fill="url(#g1)"/>
+  <rect width="1400" height="800" fill="url(#grill)" opacity="0.5"/>
+  <circle cx="100"  cy="100"  r="180" fill="#ff6600" opacity="0.07"/>
+  <circle cx="1300" cy="700"  r="250" fill="#c04000" opacity="0.08"/>
+  <circle cx="700"  cy="400"  r="350" fill="#ff8800" opacity="0.05"/>
+  <text x="200"  y="300" font-size="120" opacity="0.06" font-family="sans-serif">🍔</text>
+  <text x="900"  y="600" font-size="100" opacity="0.05" font-family="sans-serif">🔥</text>
+  <text x="500"  y="180" font-size="90"  opacity="0.06" font-family="sans-serif">🥓</text>
+  <text x="1100" y="250" font-size="110" opacity="0.05" font-family="sans-serif">🧀</text>
+</svg>
